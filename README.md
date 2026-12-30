@@ -19,12 +19,12 @@ GitHub Pages はリポジトリが **Public** である必要があります。�
 連携中のGitHubトークンには新規リポジトリ作成権限がないため、次の1ステップだけ本人の操作が必要です。
 
 1. Safariで <https://github.com/new> を開く
-   - **Repository name**：`natsuki-apps-support`
+   - **Repository name**：`apps-support`
    - **Public** を選ぶ（PrivateだとGitHub Pagesが使えません）
    - 「Add a README file」はチェックしたままでOK → **Create repository**
 2. 以降はこちら側で、このフォルダの中身をそのリポジトリへ push し、Settings → Pages で
    Branch を `main` / フォルダを `/ (root)` に設定します。
-3. 公開URL（予定）：`https://hashimotonatsuki0726-netizen.github.io/natsuki-apps-support/`
+3. 公開URL（予定）：`https://hashida-works.github.io/apps-support/`
 
 このフォルダの `publish.sh` が、push と Pages の有効化（main / root）まで自動で行います。
 

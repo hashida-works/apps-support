@@ -1,13 +1,13 @@
 #!/usr/bin/env bash
 # 公共プライバシーポリシーページを GitHub Pages で公開する。
-# 前提：Public リポジトリ natsuki-apps-support が本人によって作成済みであること。
-#   作成手順（1ステップ）：Safari で https://github.com/new → name: natsuki-apps-support → Public → Create repository
-# 使い方：bash publish.sh            （既定: hashimotonatsuki0726-netizen/natsuki-apps-support）
+# 前提：Public リポジトリ apps-support が本人によって作成済みであること。
+#   作成手順（1ステップ）：Safari で https://github.com/new → name: apps-support → Public → Create repository
+# 使い方：bash publish.sh            （既定: hashida-works/apps-support）
 #         OWNER=xxx REPO=yyy bash publish.sh
 set -euo pipefail
 
-OWNER="${OWNER:-hashimotonatsuki0726-netizen}"
-REPO="${REPO:-natsuki-apps-support}"
+OWNER="${OWNER:-hashida-works}"
+REPO="${REPO:-apps-support}"
 DIR="$(cd "$(dirname "$0")" && pwd)"
 
 cd "$DIR"
